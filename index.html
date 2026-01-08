@@ -1,0 +1,93 @@
+from IPython.core.display import display, HTML
+
+html_content = """
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tumihair | Lashes Booking</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #fff0f5;  
+            text-align: center;
+            padding: 20px;
+        }
+        header {
+            background-color: #ff69b4;  
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .slogan {
+            font-style: italic;
+            margin-top: 5px;
+        }
+        h2 { color: #d147a3; }
+        .service {
+            border: 1px solid #ffb6c1; 
+            padding: 15px;
+            margin: 15px auto;
+            border-radius: 8px;
+            max-width: 400px;
+            background-color: #ffe4ec; 
+        }
+        .book-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 15px 25px;
+            background-color: #ff69b4; 
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        .booking-note {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #d147a3;
+            line-height: 1.5;
+        }
+        h3 { margin-bottom: 5px; }
+        p { margin: 5px 0; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Tumihair</h1>
+        <div class="slogan">Where Beauty Meets Versatility</div>
+    </header>
+
+    <div class="service"><h3>Classic Lashes</h3><p>Price: M180</p></div>
+    <div class="service"><h3>Hybrid Lashes</h3><p>Price: M230</p></div>
+    <div class="service"><h3>Volume Lashes</h3><p>Price: M280</p></div>
+    <div class="service"><h3>Mega Volume Lashes</h3><p>Price: M350</p></div>
+
+    <h2>Refills</h2>
+    <div class="service"><h3>Classic Lashes</h3><p>2 Weeks: M105</p><p>3 Weeks: M130</p></div>
+    <div class="service"><h3>Hybrid Lashes</h3><p>2 Weeks: M130</p><p>3 Weeks: M160</p></div>
+    <div class="service"><h3>Volume Lashes</h3><p>2 Weeks: M160</p><p>3 Weeks: M190</p></div>
+    <div class="service"><h3>Mega Volume Lashes</h3><p>2 Weeks: M200</p><p>3 Weeks: M230</p></div>
+
+    <div class="booking-note">
+        M100 deposit fee is required to secure your slot: 63302309, Reitumetse Tale. <br>
+        Please honor your appointment on time. If you must cancel, please do it 24 hrs before your appointment time. <br>
+        Location: Sekamaneng
+    </div>
+
+    <a class="book-btn" href="https://wa.me/26663302309" target="_blank">Book via WhatsApp</a>
+
+</body>
+</html>
+"""
+
+# 1️⃣ Save the file
+with open("index.html", "w") as f:
+    f.write(html_content)
+
+# 2️⃣ Display it inside Colab
+display(HTML(html_content))
+
+print("✅ index.html created and previewed above! Scroll up to see it.")
+            
